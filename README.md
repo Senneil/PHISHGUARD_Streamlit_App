@@ -13,16 +13,7 @@ Gradient Boosting phishing website detector (CST 9/L – Machine Learning, Unive
 | `phishing.csv` | Kaggle dataset (used for retraining and the "random record" buttons) |
 | `requirements.txt` | Python packages |
 
-## Run
-```bash
-pip install -r requirements.txt
-streamlit run app.py
-```
-The app opens at http://localhost:8501.
 
-If `model.joblib` was saved with a different scikit-learn version and won't load,
-the app automatically retrains from `phishing.csv` (about 30 seconds). You can also run
-`python train_model.py` yourself.
 
 ## Results reproduced from the notebook
 | Model | Accuracy | F1 | Recall | ROC-AUC |
