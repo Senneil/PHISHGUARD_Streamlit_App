@@ -1,7 +1,0 @@
-streamlit>=1.36
-scikit-learn==1.9.1
-pandas
-joblib
-requests
-beautifulsoup4
-python-whois
